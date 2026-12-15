@@ -1,0 +1,6 @@
+{
+  "name": "Laundry Desk",
+  "description": "Searchable laundry shop register for intake, care warnings, pricing, payments, status tracking, and owner financial reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
